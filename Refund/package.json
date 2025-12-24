@@ -1,0 +1,35 @@
+{
+  "name": "refund-class",
+  "version": "1.0.0",
+  "description": "A comprehensive class for managing refund records in ScyllaDB (Alternator) with idempotency, soft delete, and monitoring capabilities",
+  "main": "src/RefundClass.js",
+  "scripts": {
+    "start": "node examples/usage-examples.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.js",
+    "setup-table": "node scripts/setup-table.js",
+    "example": "node examples/usage-examples.js"
+  },
+  "keywords": [
+    "refund",
+    "scylladb",
+    "dynamodb",
+    "alternator",
+    "idempotency",
+    "soft-delete"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "aws-sdk": "^2.1500.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
